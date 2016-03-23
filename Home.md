@@ -22,7 +22,7 @@ Welcome to the AI_Mastermind wiki!
 
 <tr>
 <td>March 28</td>
-<td>Implement constraint satisfaction</td>
+<td>Implement genetic algorithms</td>
 </tr>
 
 <tr>
@@ -31,7 +31,7 @@ Welcome to the AI_Mastermind wiki!
 
 <tr>
 <td>April 4</td>
-<td>Implement genetic algorithms</td>
+<td>Implement constraint satisfaction</td>
 </tr>
 
 <tr>
