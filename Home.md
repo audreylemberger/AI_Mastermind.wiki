@@ -22,7 +22,7 @@ Welcome to the AI_Mastermind wiki!
 
 <tr>
 <td>March 28</td>
-<td>Implement genetic algorithms</td>
+<td>Create class Random to test Base Code</td>
 </tr>
 
 <tr>
@@ -31,12 +31,12 @@ Welcome to the AI_Mastermind wiki!
 
 <tr>
 <td>April 4</td>
-<td>Implement constraint satisfaction</td>
+<td>Implement genetic algorithms</td>
 </tr>
 
 <tr>
 <td>April 11</td>
-<td></td>
+<td>Implement constraint satisfaction</td>
 </tr>
 
 <tr>
