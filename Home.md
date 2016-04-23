@@ -45,7 +45,7 @@ Welcome to the AI_Mastermind wiki!
 
 <tr>
 <td>April 18</td>
-<td></td>
+<td>Debug constraint satisfaction</td>
 </tr>
 
 <tr>
